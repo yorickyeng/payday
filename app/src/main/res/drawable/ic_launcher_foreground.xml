@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="2.0"
+        android:scaleY="2.0"
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Coin/Money symbol -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M13.5,6c-4.14,0 -7.5,3.36 -7.5,7.5s3.36,7.5 7.5,7.5 7.5,-3.36 7.5,-7.5 -3.36,-7.5 -7.5,-7.5zM13.5,19c-3.03,0 -5.5,-2.47 -5.5,-5.5s2.47,-5.5 5.5,-5.5 5.5,2.47 5.5,5.5 -2.47,5.5 -5.5,5.5z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M13.5,9c-2.48,0 -4.5,2.02 -4.5,4.5s2.02,4.5 4.5,4.5 4.5,-2.02 4.5,-4.5 -2.02,-4.5 -4.5,-4.5zM13.5,16c-1.38,0 -2.5,-1.12 -2.5,-2.5s1.12,-2.5 2.5,-2.5 2.5,1.12 2.5,2.5 -1.12,2.5 -2.5,2.5z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M12,11.5h3v1h-3z"/>
+    </group>
+</vector>
